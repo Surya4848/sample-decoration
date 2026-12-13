@@ -414,13 +414,6 @@ function initHeroToDecorationsSnap(lenis) {
   const hero = document.querySelector(".hero");
   if (!services || !hero || hero.nextElementSibling !== services) return;
   const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
-  const heroServices = hero.closest(".hero-services");
-  if (heroServices) {
-    const videoLayerObserver = new IntersectionObserver((entries) => {
-      hero.classList.toggle("video-background-pinned", entries.some((entry) => entry.isIntersecting));
-    });
-    videoLayerObserver.observe(heroServices);
-  }
 
   let touchStartY = null;
 

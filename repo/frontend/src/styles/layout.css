@@ -351,14 +351,6 @@ footer {
   pointer-events: none;
 }
 
-.hero.video-background-pinned {
-  position: fixed;
-  inset: 0 0 auto;
-  height: 100vh;
-  height: 100dvh;
-  z-index: 0;
-}
-
 body.intro-live .hero.has-media {
   padding: 0;
 }
